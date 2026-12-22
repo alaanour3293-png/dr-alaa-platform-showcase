@@ -32,6 +32,12 @@
 | ![لوحة التحكم](screenshots/5-admin-panel.jpg) | |
 | لوحة تحكم المدرّس | |
 
+## عايز منصة زي دي لمدرسين أو مركز؟
+
+في صفحة عرض مخصصة للمدرسين والمراكز التعليمية — إيه اللي بتاخده، والسعر، وإنك تجرّب منصة شغّالة قبل ما تدفع:
+
+**https://dr-alaa-platform.pages.dev/for-teachers/**
+
 ## صفحات الكورسات
 
 - https://dr-alaa-platform.pages.dev/courses/
@@ -61,3 +67,5 @@ Students sign up, pick their grade and track, and see the courses they are enrol
 Built with a static front end (Cloudflare Pages), Supabase for auth and data with row-level security, and a small serverless function for push delivery.
 
 **Available for hire:** platforms like this one, landing pages and websites, online exam systems with automatic grading, and Arabic explainer videos. Contact: alaanour3293@gmail.com
+
+**For teachers and learning centres:** https://dr-alaa-platform.pages.dev/for-teachers/ — what you get, the starting price, and a live demo to try before paying.
